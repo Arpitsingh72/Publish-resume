@@ -1,0 +1,14 @@
+{
+  "name": "@arpit72",
+  "version": "1.0.0",
+  "description": "My resume published as an npm package",
+  "main": "index.js",
+  "bin": {
+    "@arpit72": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Arpit Singh",
+  "license": "ISC"
+}
